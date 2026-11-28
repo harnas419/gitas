@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Zrzuty ekranu (mogą zawierać Twój obraz z kamery)
+zrzuty/
+
+# Twoje postępy (zostają tylko na tym komputerze)
+dane/
+
+# Zbudowana aplikacja (tworzy ją zbuduj_aplikacje.sh)
+build/
+
+# macOS
+.DS_Store

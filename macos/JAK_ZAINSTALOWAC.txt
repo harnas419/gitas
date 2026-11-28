@@ -1,0 +1,31 @@
+GITAS – nauka gry na gitarze (macOS, działa offline)
+=====================================================
+
+Wymagania: Mac z procesorem Apple (M1, M2, M3, M4…) i macOS 13 lub nowszy.
+Nie trzeba niczego doinstalowywać ani mieć internetu.
+
+INSTALACJA
+1. Przeciągnij „Gitas.app” do folderu „Programy” (Applications).
+2. Pierwsze uruchomienie: otwórz Programy, kliknij Gitas PRAWYM przyciskiem → „Otwórz”.
+   macOS ostrzeże, że aplikacja nie pochodzi z App Store / od zidentyfikowanego
+   dewelopera (nie jest podpisana płatnym certyfikatem Apple). To normalne.
+   - Jeśli pojawi się przycisk „Otwórz” – kliknij go.
+   - Jeśli jest tylko „Gotowe” / „Przenieś do kosza”: kliknij „Gotowe”, wejdź w
+     Ustawienia systemowe → Prywatność i ochrona, przewiń w dół i przy komunikacie
+     o aplikacji Gitas kliknij „Otwórz mimo to”, potem potwierdź.
+   Robisz to tylko raz – później Gitas otwiera się normalnie.
+3. Gitas zapyta o dostęp do mikrofonu – kliknij „Pozwól”. Dźwięk jest analizowany
+   tylko na tym komputerze, nic nie jest wysyłane do internetu.
+
+UŻYWANIE
+- Na start jest poziom „Pierwsze kroki” (14 najważniejszych chwytów). Zmienisz go
+  w menu „Poziom” na górnym pasku albo pigułką obok logo Gitas.
+- Stroik: przycisk „Stroik” albo klawisz T.
+- Najlepiej grać w ciszy, gitara ok. 30–100 cm od laptopa.
+
+GDZIE SĄ MOJE DANE
+Postępy i wpisane teksty piosenek: ~/Library/Application Support/Gitas
+(żeby zacząć od zera, usuń ten folder). Log błędów: ~/Library/Logs/Gitas.log
+
+ODINSTALOWANIE
+Przenieś Gitas.app do kosza (i ewentualnie folder z danymi powyżej).

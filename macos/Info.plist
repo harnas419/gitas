@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Gitas</string>
+    <key>CFBundleDisplayName</key>
+    <string>Gitas</string>
+    <key>CFBundleIdentifier</key>
+    <string>pl.local.gitas</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>Gitas</string>
+    <key>CFBundleIconFile</key>
+    <string>Gitas</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.music</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Gitas słucha Twojej gitary, żeby rozpoznawać akordy i stroić struny. Dźwięk jest analizowany tylko na tym komputerze.</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Pliki programu Gitas (kod i Twoje postępy) leżą w folderze Biurko/claude/gitara.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Kamera nie jest używana w tej wersji aplikacji.</string>
+</dict>
+</plist>
